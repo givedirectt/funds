@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIVE DIRECT FOUNDATION</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: #333;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            padding: 20px;
+        }
+        
+        .page {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        .active {
+            display: block;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 20px 0;
+            background: linear-gradient(45deg, #1a2a6c, #b21f1f);
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .header h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        
+        .content {
+            padding: 15px;
+            line-height: 1.6;
+        }
+        
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .option-btn {
+            padding: 15px;
+            background: linear-gradient(45deg, #1a2a6c, #b21f1f);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+        }
+        
+        .option-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #1a2a6c;
+        }
+        
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+        
+        .nav-btn {
+            padding: 12px 20px;
+            background: #1a2a6c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s;
+        }
+        
+        .nav-btn:hover {
+            background: #b21f1f;
+        }
+        
+        .whatsapp-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: #25D366;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+            text-align: center;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        
+        .whatsapp-btn:hover {
+            background: #128C7E;
+        }
+        
+        .ribbon {
+            background-color: #fdbb2d;
+            color: #333;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+        
+        .note {
+            background-color: #f8f9fa;
+            border-left: 4px solid #1a2a6c;
+            padding: 10px 15px;
+            margin: 15px 0;
+            font-style: italic;
+        }
+        
+        .fund-option {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .fund-option:hover {
+            border-color: #1a2a6c;
+            background-color: #f0f5ff;
+        }
+        
+        .fund-option.selected {
+            border-color: #1a2a6c;
+            background-color: #e6f0ff;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .header h1 {
+                font-size: 20px;
+            }
+            
+            .option-btn, .nav-btn, .whatsapp-btn {
+                padding: 12px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Page 1: Introduction -->
+        <div class="page active" id="page1">
+            <div class="header">
+                <h1>GIVE DIRECT FOUNDATION</h1>
+                <p>Financial Program</p>
+            </div>
+            <div class="content">
+                <div class="ribbon">🎀🎀🎀🎀</div>
+                <p><strong>Welcome to GIVE DIRECT FOUNDATION Financial program.</strong></p>
+                <div class="ribbon">🎀🎀🎀🎀</div>
+                
+                <h2>How does the AGENCY work?</h2>
+                <p>GIVE DIRECT works closely with African countries, helping them to shape their development projects, all aiming at eradicating poverty. AFRICAN COUNTRIES hasn't been left behind, and the organization has brought about significant development in the country. So do not hesitate to talk to us.</p>
+                
+                <p><strong>Are you ready?</strong></p>
+                
+                <div class="options">
+                    <button class="option-btn" onclick="nextPage(2)">1. Yes</button>
+                    <button class="option-btn" onclick="alert('Thank you for your interest. Please reconsider joining our program.')">2. No</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Page 2: Personal Information -->
+        <div class="page" id="page2">
+            <div class="header">
+                <h1>Personal Information</h1>
+            </div>
+            <div class="content">
+                <p><strong>Confirm your required information as follows:</strong></p>
+                
+                <div class="form-group">
+                    <label for="fullName">1. Full names</label>
+                    <input type="text" id="fullName" placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">2. Your phone number</label>
+                    <input type="tel" id="phone" placeholder="Enter your phone number">
+                </div>
+                
+                <div class="form-group">
+                    <label for="place">3. Place</label>
+                    <input type="text" id="place" placeholder="Enter your location">
+                </div>
+                
+                <div class="form-group">
+                    <label for="age">4. Age</label>
+                    <input type="number" id="age" placeholder="Enter your age">
+                </div>
+                
+                <div class="form-group">
+                    <label for="referrer">5. Please share the name of the person who connected you to our organization</label>
+                    <input type="text" id="referrer" placeholder="Enter referrer's name">
+                </div>
+                
+                <div class="navigation">
+                    <button class="nav-btn" onclick="prevPage(1)">Back</button>
+                    <button class="nav-btn" onclick="nextPage(3)">Next</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Page 3: Network Selection -->
+        <div class="page" id="page3">
+            <div class="header">
+                <h1>Network Selection</h1>
+            </div>
+            <div class="content">
+                <p><strong>Which network line you would like to receive promotion on it?</strong></p>
+                
+                <div class="options">
+                    <button class="option-btn" onclick="selectNetwork('Airtel money')">1. Airtel money</button>
+                    <button class="option-btn" onclick="selectNetwork('MTN')">2. MTN</button>
+                </div>
+                
+                <div class="navigation">
+                    <button class="nav-btn" onclick="prevPage(2)">Back</button>
+                    <button class="nav-btn" onclick="nextPage(4)">Next</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Page 4: Purpose Selection -->
+        <div class="page" id="page4">
+            <div class="header">
+                <h1>Purpose of Promotion</h1>
+            </div>
+            <div class="content">
+                <p><strong>What will be your main purpose after receiving your promotion award?</strong></p>
+                
+                <div class="options">
+                    <button class="option-btn" onclick="selectPurpose('Start a business')">1. Start a business</button>
+                    <button class="option-btn" onclick="selectPurpose('Top up a business')">2. Top up a business</button>
+                    <button class="option-btn" onclick="selectPurpose('Pay school fees')">3. Pay school fees</button>
+                    <button class="option-btn" onclick="selectPurpose('Pay bills')">4. Pay bills</button>
+                    <button class="option-btn" onclick="selectPurpose('Pay rent')">5. Pay rent</button>
+                </div>
+                
+                <div class="note">
+                    <strong>Note:</strong> Kindly use your promotion award wisely.
+                </div>
+                
+                <div class="navigation">
+                    <button class="nav-btn" onclick="prevPage(3)">Back</button>
+                    <button class="nav-btn" onclick="nextPage(5)">Next</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Page 5: Donation Funds -->
+        <div class="page" id="page5">
+            <div class="header">
+                <h1>Donation Funds</h1>
+            </div>
+            <div class="content">
+                <p><strong>Which Donation Funds are you capable of paying it's activation fee?</strong></p>
+                
+                <div class="fund-option" onclick="selectFund(1)">
+                    <p><strong>1. 15,000/- REG..is ZMW.350</strong></p>
+                </div>
+                
+                <div class="fund-option" onclick="selectFund(2)">
+                    <p><strong>2. 25,000/- REG..IS ZMW. 450</strong></p>
+                </div>
+                
+                <div class="fund-option" onclick="selectFund(3)">
+                    <p><strong>3. 30,000/- REG IS ZMW..699</strong></p>
+                </div>
+                
+                <div class="fund-option" onclick="selectFund(4)">
+                    <p><strong>4. 40,000/- REG..IS ZMW 899</strong></p>
+                </div>
+                
+                <div class="fund-option" onclick="selectFund(5)">
+                    <p><strong>5. 60,000/- ..IS ZMW 1,199</strong></p>
+                </div>
+                
+                <div class="fund-option" onclick="selectFund(6)">
+                    <p><strong>6. 100,000/- REG..IS ZMW 1,599</strong></p>
+                </div>
+                
+                <div class="navigation">
+                    <button class="nav-btn" onclick="prevPage(4)">Back</button>
+                    <button class="nav-btn" onclick="nextPage(6)">Next</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Page 6: Summary and WhatsApp -->
+        <div class="page" id="page6">
+            <div class="header">
+                <h1>Submission</h1>
+            </div>
+            <div class="content">
+                <h2>Review Your Information</h2>
+                
+                <div id="summary">
+                    <!-- Summary will be populated by JavaScript -->
+                </div>
+                
+                <a class="whatsapp-btn" id="whatsappBtn" href="#" target="_blank">
+                    Submit via WhatsApp
+                </a>
+                
+                <div class="navigation">
+                    <button class="nav-btn" onclick="prevPage(5)">Back</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Store user data
+        const userData = {
+            fullName: '',
+            phone: '',
+            place: '',
+            age: '',
+            referrer: '',
+            network: '',
+            purpose: '',
+            fund: ''
+        };
+        
+        // Page navigation
+        function nextPage(pageNum) {
+            document.querySelector('.page.active').classList.remove('active');
+            document.getElementById(`page${pageNum}`).classList.add('active');
+            
+            // Update summary on last page
+            if (pageNum === 6) {
+                updateSummary();
+            }
+        }
+        
+        function prevPage(pageNum) {
+            document.querySelector('.page.active').classList.remove('active');
+            document.getElementById(`page${pageNum}`).classList.add('active');
+        }
+        
+        // Network selection
+        function selectNetwork(network) {
+            userData.network = network;
+            nextPage(4);
+        }
+        
+        // Purpose selection
+        function selectPurpose(purpose) {
+            userData.purpose = purpose;
+            nextPage(5);
+        }
+        
+        // Fund selection
+        function selectFund(fundNum) {
+            // Remove selected class from all options
+            document.querySelectorAll('.fund-option').forEach(option => {
+                option.classList.remove('selected');
+            });
+            
+            // Add selected class to clicked option
+            event.currentTarget.classList.add('selected');
+            
+            // Store selected fund
+            const funds = [
+                { amount: '15,000/-', fee: 'ZMW 350' },
+                { amount: '25,000/-', fee: 'ZMW 450' },
+                { amount: '30,000/-', fee: 'ZMW 699' },
+                { amount: '40,000/-', fee: 'ZMW 899' },
+                { amount: '60,000/-', fee: 'ZMW 1,199' },
+                { amount: '100,000/-', fee: 'ZMW 1,599' }
+            ];
+            
+            userData.fund = funds[fundNum - 1];
+            userData.fundNumber = fundNum;
+        }
+        
+        // Update summary on last page
+        function updateSummary() {
+            // Get form values
+            userData.fullName = document.getElementById('fullName').value;
+            userData.phone = document.getElementById('phone').value;
+            userData.place = document.getElementById('place').value;
+            userData.age = document.getElementById('age').value;
+            userData.referrer = document.getElementById('referrer').value;
+            
+            // Create summary HTML
+            const summaryHTML = `
+                <p><strong>Full Name:</strong> ${userData.fullName || 'Not provided'}</p>
+                <p><strong>Phone:</strong> ${userData.phone || 'Not provided'}</p>
+                <p><strong>Place:</strong> ${userData.place || 'Not provided'}</p>
+                <p><strong>Age:</strong> ${userData.age || 'Not provided'}</p>
+                <p><strong>Referrer:</strong> ${userData.referrer || 'Not provided'}</p>
+                <p><strong>Network:</strong> ${userData.network || 'Not selected'}</p>
+                <p><strong>Purpose:</strong> ${userData.purpose || 'Not selected'}</p>
+                <p><strong>Selected Fund:</strong> ${userData.fund ? `${userData.fund.amount} (Fee: ${userData.fund.fee})` : 'Not selected'}</p>
+            `;
+            
+            document.getElementById('summary').innerHTML = summaryHTML;
+            
+            // Update WhatsApp button
+            const message = `GIVE DIRECT FOUNDATION Application:
+Name: ${userData.fullName}
+Phone: ${userData.phone}
+Place: ${userData.place}
+Age: ${userData.age}
+Referrer: ${userData.referrer}
+Network: ${userData.network}
+Purpose: ${userData.purpose}
+Selected Fund: ${userData.fund ? `${userData.fund.amount} (Fee: ${userData.fund.fee})` : 'Not selected'}`;
+            
+            const encodedMessage = encodeURIComponent(message);
+            document.getElementById('whatsappBtn').href = `https://wa.me/260763892587?text=${encodedMessage}`;
+        }
+        
+        // Form validation on page 2
+        document.getElementById('page2').addEventListener('input', function() {
+            const fullName = document.getElementById('fullName').value;
+            const phone = document.getElementById('phone').value;
+            const place = document.getElementById('place').value;
+            const age = document.getElementById('age').value;
+            const referrer = document.getElementById('referrer').value;
+            
+            // Enable next button only if all fields are filled
+            const nextBtn = document.querySelector('#page2 .nav-btn:last-child');
+            if (fullName && phone && place && age && referrer) {
+                nextBtn.disabled = false;
+                nextBtn.style.opacity = '1';
+            } else {
+                nextBtn.disabled = true;
+                nextBtn.style.opacity = '0.5';
+            }
+        });
+        
+        // Initialize page 2 next button as disabled
+        document.querySelector('#page2 .nav-btn:last-child').disabled = true;
+        document.querySelector('#page2 .nav-btn:last-child').style.opacity = '0.5';
+    </script>
+</body>
+</html>
